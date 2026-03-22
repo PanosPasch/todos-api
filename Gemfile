@@ -50,7 +50,7 @@ group :development, :test do
 
   gem "rspec-rails", "~> 6.1"
 
-  gem "bcrypt", "~> 3.1.7"
+  gem "bcrypt", "~> 3.1.22"
 
   gem "rswag"
 end
